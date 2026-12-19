@@ -1,17 +1,27 @@
-KOREAN DAILY — UPDATED BUILD
+KOREAN DAILY — EPS-TOPIK TOPIC REVIEW BUILD
 
-Included files:
-- index.html: Minah teacher heading and app layout
-- style.css: warm neutral Liquid Glass theme (sage, cream, and soft beige; no violet/blue theme)
-- app.js: curated everyday Korean essentials appear immediately, including verbs and adjectives such as to eat, to drive, to be cold, to be hot, to be hungry, and more. It also attempts to load the larger online vocabulary collection.
+FILES
+- index.html: app layout and Minah introduction
+- style.css: Liquid Glass theme
+- app.js: vocabulary, topic categories, flashcards, quiz, saved and learned words
 - manifest.json: install metadata
-- service-worker.js: updated cache version so browsers can refresh the app shell
+- service-worker.js: app-shell cache (version updated)
 
-HOW TO UPDATE GITHUB PAGES
-1. Extract this ZIP.
-2. Open your GitHub repository: https://github.com/evosrexgaspar-svg/korean-daily
-3. Upload all five app files from this folder to the repository root, replacing files with the same names.
-4. Commit the changes.
-5. Open the website and hard refresh (Ctrl+Shift+R). On Android Chrome, close the old app/tab and reopen the website.
+TOPIC CATEGORIES
+The Verbs and Adjectives; Taste; Season; Date/Time; Weather; Nature; Numbers Sino/Native; Family; Color; Pronoun; Things; Electric Appliances; Occupation; Place; Parts of the body; Direction; Animal; Vegetable; Fruits; Food; Drinks; Religion; School; Personal; Transportation; Sport/Hobby; Demonstrative; Country; Language; Nationality; Adverbs/Adverbials; And More Vocabulary.
 
-NOTE: The curated beginner essentials are built into app.js and do not need a separate essentials.json file. The larger online collection still requires an internet connection for its first successful download.
+STUDY FEATURES
+- Topic dropdown includes every requested topic and shows how many words are currently assigned.
+- Flashcards hide the meaning until flipped.
+- Pronunciation, save-word, learned-word and quick quiz features remain.
+- The curated starter list includes topic-specific essential vocabulary.
+- The online Koko Korean 5K dataset is still loaded when available, up to 4,500 unique terms.
+
+IMPORTANT ACCURACY NOTE
+The online dataset's category labels do not exactly match the user's EPS-TOPIK topics. The app assigns many imported entries to topics using English-meaning keyword rules; uncertain entries go to “And More Vocabulary”. Please treat topic assignment as a study aid, not an official EPS-TOPIK syllabus classification. Some words can have multiple meanings depending on context.
+
+FIRST RUN
+Upload all files to the root of the GitHub Pages repository, replacing the old versions. Open the site online once so the service worker and vocabulary can update. The online dataset needs internet on first download; the app caches data in the browser after a successful load.
+
+DATA SOURCE
+Koko Korean 5K multilingual vocabulary dataset: https://huggingface.co/datasets/jaylee8864/korean-vocabulary-5000 (CC BY 4.0).

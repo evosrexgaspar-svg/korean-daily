@@ -1,1 +1,9 @@
-{"name":"Korean Daily","short_name":"Korean Daily","start_url":"./","display":"standalone","background_color":"#f5f5fa","theme_color":"#6757d9","icons":[]}
+{
+  "name": "Korean Daily — EPS-TOPIK Vocabulary",
+  "short_name": "EPS Korean Daily",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f5fa",
+  "theme_color": "#dce8f8",
+  "icons": []
+}
